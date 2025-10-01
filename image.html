@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Upload Carousel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Image Carousel Creator</h1>
+
+    <div class="upload-section">
+        <h2>Upload 3 Images</h2>
+        <input type="file" id="imageUpload1" accept="image/*">
+        <input type="file" id="imageUpload2" accept="image/*">
+        <input type="file" id="imageUpload3" accept="image/*">
+        <button id="createCarouselBtn" disabled>Create Carousel</button>
+        <p class="upload-status" id="uploadStatus"></p>
+    </div>
+
+    <div class="carousel-container" id="carouselContainer">
+        <h2>Your Carousel</h2>
+        <div class="carousel-wrapper">
+            <div class="carousel-track" id="carouselTrack">
+                </div>
+            <button class="prev-btn" id="prevBtn">&lt;</button>
+            <button class="next-btn" id="nextBtn">&gt;</button>
+        </div>
+        <p class="no-images-msg" id="noImagesMsg">Please upload 3 images to create the carousel.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
